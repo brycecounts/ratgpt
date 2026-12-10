@@ -2,7 +2,8 @@
 
 A silly project inspired by the soldier crab ball gate [1].
 
-[Experimental crab ball gate, Figure 5(a)](https://content.wolfram.com/sites/13/2019/01/20-2-2.pdf#page=9)
+<img width="269" height="377" alt="crabphoto" src="https://github.com/user-attachments/assets/8677ed4c-61d4-4613-bad6-b7fa29e86d05" />
+
 
 Instead of crabs, we use rats, hence: ratGPT. Simulated rat collisions implement bitwise AND gates. Weighted collision outcomes are accumulated into signed, quantized matrix products used by the attention and linear layers of a tiny autoregressive transformer, including approximate backward passes. Other operations use PyTorch. The animation replays selected operands from the actual computation.
 
