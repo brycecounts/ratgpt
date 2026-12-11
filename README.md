@@ -1,6 +1,6 @@
 # ratGPT
 
-A silly project inspired by the soldier crab ball gate [1].
+A pointless theoretical project inspired by the soldier crab ball gate [1] and losing my kingdom to plague on CK3.
 
 <img width="269" height="377" alt="crabphoto" src="https://github.com/user-attachments/assets/8677ed4c-61d4-4613-bad6-b7fa29e86d05" />
 
